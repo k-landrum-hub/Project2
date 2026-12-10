@@ -38,5 +38,48 @@ int charcnt(char* ptr, char c) {
         }
         ptr++;
     }
+    return count;
+}
+
+//int repeat(char* ptr) {
+//    if (*ptr == '\0') {
+//        return 0;
+//    }
+//
+//    int count = 0;
+//    char* start = ptr;
+//
+//    while (*(ptr + 1) != '\0') {
+//        // Count only the FIRST pair of a consecutive run
+//        bool isRepeatPair = (*ptr != ' ' && *ptr == *(ptr + 1));
+//        bool isStartOfRun = (ptr == start || *ptr != *(ptr - 1));
+//
+//        if (isRepeatPair && isStartOfRun) {
+//            count++;
+//        }
+//        ptr++;
+//    }
+//
+//    return count;
+//}
+
+void reverse(char* ptr) {
+    if (*ptr == '\0') {
+        return;
+    }
+
+    char* end = ptr;
+    while (*(end + 1) != '\0') {
+        end++;
+    }
+
+    while (ptr < end) {
+        char temp = *ptr;
+        *ptr = *end;
+        *end = temp;
+        ptr++;
+        end--;
+    }
+    
 }
 
