@@ -41,13 +41,13 @@ int charcnt(char* ptr, char c) {
     return count;
 }
 
-//int repeat(char* ptr) {
-//    if (*ptr == '\0') {
-//        return 0;
-//    }
-//
-//    int count = 0;
-//    char* start = ptr;
+int repeat(char* ptr) {
+    if (*ptr == '\0') {
+        return 0;
+    }
+
+    int count = 0;
+    char* start = ptr;
 
     while (*(ptr + 1) != '\0') {
         // Count only the FIRST pair of a consecutive run
